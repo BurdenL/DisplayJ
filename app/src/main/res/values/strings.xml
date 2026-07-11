@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DisplayJ</string>
+    <string name="label_input_hint">输入设备标签文本</string>
+    <string name="apply_button">应用</string>
+    <string name="apply_success">壁纸和通知已更新</string>
+    <string name="apply_empty_error">请输入文本</string>
+    <string name="notification_channel_name">设备标签</string>
+    <string name="notification_channel_description">在通知栏常驻显示当前设备标签</string>
+    <string name="notification_title">设备标签</string>
+    <string name="gaid_button">获取GAID</string>
+    <string name="gaid_fetching">正在获取GAID…</string>
+</resources>
